@@ -197,7 +197,8 @@
 | [INCIDIOUS](https://incidious.se)                                                                                                          | ONLINE           |                                  |
 | [INFECTED ZONE](https://infected-zone.com)                                                                                                 | ONLINE           |                                  |
 | [INFINITY](https://infinity.ink)                                                                                                           | ONLINE           |                                  |
-| [INTELFORUMS](https://intelforums.cc)                                                                                                      | ONLINE           |                                  |
+| [INTELFORUMS](https://intelforums.cc)                                                                                                      | ONLINE           | [Telegram channel](https://t.me/intelforums), [Telegram group](https://t.me/loungexo) |
+| [INTELFORUMS (Dark)](http://g5dvsobdytf36bla2rt6l7whv7yl3ewzc5dz2hkpl4r525tnyspa4ryd.onion/)                                               | ONLINE           |                                  |
 | [ITALIAN DARKNET COMMUNITY 3.0 (Dark)](http://dhri7ogvfpnflpkj3sc5x7umjl4gd26bkukzotbwdy76yjp5qvhjzmqd.onion)                              | OFFLINE          |                                  |
 | [KCC](http://kcc.cat)                                                                                                                      | ONLINE           |                                  |
 | [KICKASS](http://o3nqszgvtqwcc2mxqcqgeyulkh6spiv6yaahgu7znaphzmikfvpu5aad.onion)                                                           | ONLINE           |                                  |

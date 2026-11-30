@@ -80,6 +80,7 @@
 | [CARDERS.BIZ](https://carders.biz)                                                                                                         | ONLINE           |                                  |
 | [CARDMAFIA](https://cardmafia.cc)                                                                                                          | ONLINE           |                                  |
 | [CARDING FORUM (Deep)](https://cardingforum.cx)                                                                                            | OFFLINE          |                                  |
+| [CAYENNE](https://cayenne.to/)                                                                                                             | ONLINE           |                                  |
 | [CEBULKA](http://cebulka7uxchnbpvmqapg5pfos4ngaxglsktzvha7a5rigndghvadeyd.onion)                                                           | ONLINE           |                                  |
 | [CENTER CLUB](https://center-club.io)                                                                                                      | ONLINE           |                                  |
 | [CHITACHOK](https://chitachok.ru)                                                                                                          | ONLINE           |                                  |

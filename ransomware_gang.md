@@ -330,6 +330,7 @@
 |[Kill Security 3.0](http://ks5424y3wpr5zlug5c7i6svvxweinhbdcqcfnptkfcutrncfazzgz5id.onion)|ONLINE||||
 |[KITTYKATKREW](https://vs6ccwled72hwmescxr2e32mmfrm6vbqbo7gbmmkxnu7g5fps7ndeeyd.onion)|ONLINE||||
 |[KNIGHT (ex CYCLOPS)](http://knight3xppu263m7g4ag3xlit2qxpryjwueobh7vjdc3zrscqlfu3pqd.onion)|ONLINE||9096AD7062A4232F5AA31C2F7C4DF0AC1EAD10B78D40A6A3328AD142A42B555E635954D8B6C5||
+|[KOTIK](http://kotikkkgwkvwbvsy7ipjn5jvpo4ir7cvqc5w4aiemmjl5hugx5rb5fid.onion)|ONLINE||05deadcc103ccd2245c14a69b41fa75c017483d78d9f3da2eeb2a7fd7133d8291e||
 |[Kraken](http://krakenccj3wr23452a4ibkbkuph4d6soyx2xgjoogtuamc3m7u7wemad.onion)|ONLINE||||
 |[KRYBIT](http://krybitxdpxohsmjooeb3gbgpmdddreh6mnflzac6bnezz74b7yje67yd.onion)|ONLINE||||
 |[KRYBIT](http://krybitx3fh5krdnhegyp2ob3lhizsaiadturtio3ginf7it5gsdgu2yd.onion)|ONLINE||||

@@ -974,7 +974,7 @@
 |https://t.me/n2LP_wVf79c2YzM0|OFFLINE|Infrastructure Destruction Squad||
 |https://t.me/+Z2ENGFMlQjdkNmU8|EXPIRED|Infrastructure Destruction Squad||
 |https://t.me/jacuzzi|ONLINE|life of the party (breached.st forum)||
-|https://t.me/breaches|ONLINE|Breaches (breached.st forum)||
+|https://t.me/breaches|ONLINE|Breaches: Data Marketplace||
 |https://t.me/breached_su|OFFLINE|breached (breached.su forum)||
 |https://t.me/+eT1mVGSR-AxmNDlk|OFFLINE|FEMBOYSec Intelligence (FEMBOY forum)||
 |https://t.me/ironatlas_organization|ONLINE|ɪʀᴏɴ ᴀᴛʟᴀꜱ ɴᴇᴡ ɢᴇɴᴇʀᴀᴛɪᴏɴ||
@@ -1022,7 +1022,6 @@
 |https://t.me/+HrZbMsIRlIQ3NTU1|EXPIRED|Scattered hunters Back Up||
 |https://t.me/Hexvior_breach|ONLINE|Hexvior OSINT||
 |https://t.me/RFShoutbox|ONLINE|Raid Forums||
-|https://t.me/breaches|ONLINE|Breaches||
 |https://t.me/TripleXTriple|ONLINE|TripleX||
 |https://t.me/normalhuntercrime|ONLINE|Normal Hunters||
 |https://t.me/DarkLancer_news|OFFLINE|DarkLancer_news||

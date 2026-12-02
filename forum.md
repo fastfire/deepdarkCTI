@@ -74,7 +74,7 @@
 | [BREACH FORUMS](https://breachforums.sb/)                                                                                                  | OFFLINE          |                                  |
 | [BREACH FORUMS](https://pwnforums.lst/)                                                                                                    | OFFLINE          |                                  |
 | [BREACH FORUMS](https://pwnforums.ms/)                                                                                                     | ONLINE           |                                  |
-| [BREACH FORUMS](https://bf.st)                                                                                                             | ONLINE           |                                  |
+| [BREACH FORUMS](https://bf.st)                                                                                                             | ONLINE           | https://t.me/+PugKarImuyQ1NDI1    |
 | [BREACHSTARS](https://breachstars.io/)                                                                                                     | OFFLINE          |                                  |
 | [BTTFORUM](https://btt-club.top)                                                                                                           | OFFLINE          |                                  |
 | [CARDERS.BIZ](https://carders.biz)                                                                                                         | ONLINE           |                                  |

@@ -1101,4 +1101,5 @@
 |https://t.me/+lmmAJ5BGCn9lMWJl|VALID|NoName057(16) - IT||
 |https://t.me/+eb5QyBumgG4xOGU9|VALID|NoName057(16) - RU||
 |https://t.me/+dfsmbbuDp4s5YzJk|VALID|NoName057(16) - FR||
+|https://t.me/+_kTrMenwSBo5OGMx|VALID|BLACK-ERIS|Ransomware gang|
 |https://t.me/+PugKarImuyQ1NDI1|VALID|BreachForums (bf.st)|Forum|

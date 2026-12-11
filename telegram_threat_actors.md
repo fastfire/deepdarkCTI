@@ -1102,3 +1102,4 @@
 |https://t.me/+dfsmbbuDp4s5YzJk|VALID|NoName057(16) - FR||
 |https://t.me/+_kTrMenwSBo5OGMx|VALID|BLACK-ERIS|Ransomware gang|
 |https://t.me/+PugKarImuyQ1NDI1|VALID|BreachForums (bf.st)|Forum|
+|https://t.me/Aptlazarus|ONLINE|APT38 LAZARUS GROUP||

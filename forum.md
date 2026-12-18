@@ -194,6 +194,7 @@
 | [HELIUM](http://fahue6hb7odzns36vfoi2dqfvqvjq4btt7vo52a67jivmyz6a6h3vzqd.onion/login)                                                      | ONLINE           |                                  |
 | [HOHEKAMMER](http://hohekammer.cc)                                                                                                         | ONLINE           |                                  |
 | [HYDRA](https://hydraforums.io)                                                                                                            | ONLINE           |                                  |
+| [ICEFORUMS (Dark)](http://icefozomd2irxtl7ozyycevs4ggvffxmyvecninrczdv3j2vpmx23tad.onion/)                                                 | ONLINE           |                                  |
 | [IFUD](https://ifud.cx)                                                                                                                    | OFFLINE          |                                  |
 | [IN4BZ](https://in4.bz)                                                                                                                    | ONLINE           |                                  |
 | [INCIDIOUS](https://incidious.se)                                                                                                          | ONLINE           |                                  |

@@ -1104,3 +1104,4 @@
 |https://t.me/+PugKarImuyQ1NDI1|VALID|BreachForums (bf.st)|Forum|
 |https://t.me/Aptlazarus|ONLINE|APT38 LAZARUS GROUP||
 |https://t.me/luckyhacker42|ONLINE|OxCloud Ops||
+|https://t.me/+cJWfJ5Ptqik4ZmY1|VALID|SHINY CORP 3||

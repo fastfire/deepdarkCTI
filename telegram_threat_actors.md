@@ -84,7 +84,7 @@
 |https://t.me/+WbDFfZ2OOvdjY2M0|EXPIRED|Deanon ClubV7||
 |https://t.me/+WCSE2vgon6IYGLgz|VALID|||
 |https://t.me/+wlf3z9fVHqgzYzk1|EXPIRED|Darks chat||
-|https://t.me/+wP33Q9NXAURlMzNk|VALID|AnonSec|DDoS|
+|https://t.me/+wP33Q9NXAURlMzNk|EXPIRED|AnonSec|DDoS|
 |https://t.me/+Wr6WoTXzjk0zMWI0|EXPIRED|Hunt3r Kill3rs private group||
 |https://t.me/+x9tlrn-DoOw0NmNl|EXPIRED|Team BlackDragonSec||
 |https://t.me/+xQ7QAiDH5NMwZGY9|EXPIRED|Garuda Hacktivis|DDoS|
@@ -826,7 +826,7 @@
 |https://t.me/joinchat/mexyxU88FCswM2Yy|EXPIRED|NoName057 DDoSia Project|DDoS|
 |https://t.me/Keymous_main|OFFLINE|Keymous+|DDoS|
 |https://t.me/FireWireMaroc|OFFLINE|Fire Wire Maroc|DDoS & Data Leaks|
-|https://t.me/gangexposed_eng|ONLINE|Gang Exposed Chat||
+|https://t.me/gangexposed_eng|OFFLINE|Gang Exposed Chat||
 |https://t.me/Hyder_N3x|OFFLINE|Hyder_N3x|DDoS|
 |https://t.me/+DdTJZYISZSs0MzRk|VALID|Hyder_N3x Buckup Channel|DDoS|
 |https://t.me/T34M_F34RL3SSS|OFFLINE|Team Fearless|DDoS|
@@ -863,7 +863,7 @@
 |https://t.me/H3yder_N3ex|OFFLINE|Hyder_Nex||
 |https://t.me/Cyb3rBlitz|ONLINE|Cyber Blitz||
 |https://t.me/hezi_rash|OFFLINE|Hezi Rash||
-|https://t.me/KALOSHA319|ONLINE|Kal Egy 319||
+|https://t.me/KALOSHA319|OFFLINE|Kal Egy 319||
 |https://t.me/ripalldaguyz|OFFLINE|scattered LAPSUS$ hunters 7.0|related to Scattered Spider|
 |https://t.me/lunarisS3C/|ONLINE|LunarisSec|Data Leaks||
 |https://t.me/Darkstormteamback|ONLINE|Dark Storm Team||
@@ -1032,12 +1032,12 @@
 |https://t.me/ShadowClawz404v2|ONLINE|Shadow Clawz 404 - v.2|DDoS|
 |https://t.me/jacuzszi|OFFLINE|The Jacuzzi New Era||
 |https://t.me/team1914_backup|ONLINE|Team1914_backup|DDoS|
-|https://t.me/team1914_official|ONLINE|Team1914_official_Chat|DDoS|
-|https://t.me/+5Q-AbruRPvs1ODg1|VALID|Team1914_official|DDoS|
+|https://t.me/team1914_official|OFFLINE|Team1914_official_Chat|DDoS|
+|https://t.me/+5Q-AbruRPvs1ODg1|EXPIRED|Team1914_official|DDoS|
 |https://t.me/xServerKillersx|ONLINE|Server Killers||
 |https://t.me/raidbinchat|ONLINE|RaidBin||
 |https://t.me/+gchoNXafnZRiMzg0|EXPIRED|I Am Not A villain||
-|https://t.me/+bcLw92YXGD9kZWNk|VALID|Tor Zireael||
+|https://t.me/+bcLw92YXGD9kZWNk|EXPIRED|Tor Zireael||
 |https://t.me/dr4k7h|OFFLINE|DR4K7H CYBER TEAM ( D C T )||
 |https://t.me/+SixmeKWogKY1NTk0|VALID|For Close System - F.C.S||
 |https://t.me/ForCloseSystem|ONLINE|For Close System - F.C.S||
@@ -1048,48 +1048,47 @@
 |https://t.me/+S2ElF-QqbdA4MGU1|EXPIRED|SH||
 |https://t.me/SHdatacenter|ONLINE|ShinyHunters Leaks||
 |https://t.me/LoungePF|ONLINE|LougnPF (Pwnforums)|Forum|
-|https://t.me/+is1gFZnRfK40YmY1|VALID|SH - PART 2||
-|https://t.me/+QtwXY6nRr_8wODI1|VALID|SH - PART 3||
-|https://t.me/+knSjTUFyz2k5N2U1|VALID|SH - PART 4||
-|https://t.me/+DrRnoicKhmM2NjBl|VALID|SH - PART 5||
+|https://t.me/+is1gFZnRfK40YmY1|EXPIRED|SH - PART 2||
+|https://t.me/+QtwXY6nRr_8wODI1|EXPIRED|SH - PART 3||
+|https://t.me/+knSjTUFyz2k5N2U1|EXPIRED|SH - PART 4||
+|https://t.me/+DrRnoicKhmM2NjBl|EXPIRED|SH - PART 5||
 |https://t.me/syndnet|ONLINE|fuck society||
 |https://t.me/cybertroll2|OFFLINE|CyberTroll Team Main||
 |https://t.me/ShinyEquationCartel|ONLINE|ShinyEquationCartel||
 |https://t.me/Breachforumsh|ONLINE|Breachforums Official||
 |https://t.me/+rA5BG6LgMEEyYzJk|VALID|Houthi Hacker 711||
 |https://t.me/shinyequationcartelbackup|ONLINE|S.E.C||
-|https://t.me/+c6YjupW8zIVkOTQ1|VALID|Official SH contact||
-|https://t.me/espeonsh|ONLINE|ShinyHunters/Lapsus$/UNC6783||
+|https://t.me/+c6YjupW8zIVkOTQ1|EXPIRED|Official SH contact||
+|https://t.me/espeonsh|OFFLINE|ShinyHunters/Lapsus$/UNC6783||
 |https://t.me/outsidenovember|ONLINE|OutSideNovember||
-|https://t.me/NewUNC6783|ONLINE|UNC6783||
+|https://t.me/NewUNC6783|OFFLINE|UNC6783||
 |https://t.me/infrastructuredestruction|ONLINE|Infrastructure Destruction Squad||
 |https://t.me/zzzszzsd|ONLINE|infrastructure destruction squad 聊天||
 |https://t.me/waykuratdistrc|ONLINE|WAY-KURAP OPERATION||
 |https://t.me/Ransomwareg|ONLINE|BLACKNET-00 Ransomware||
-|https://t.me/darkstormteam9|ONLINE|Dark Storm Team||
+|https://t.me/darkstormteam9|OFFLINE|Dark Storm Team||
 |https://t.me/darkstormteamchats|ONLINE|Dark Storm Team chat||
-|https://t.me/+yM1NGYGCKQk3MGIx|ONLINE|NoName057(16)||
-|https://t.me/+y5wwDVXk9Yg0NWQx|ONLINE|NoName057(16) eng vers||
+|https://t.me/+yM1NGYGCKQk3MGIx|EXPIRED|NoName057(16)||
+|https://t.me/+y5wwDVXk9Yg0NWQx|EXPIRED|NoName057(16) eng vers||
 |https://t.me/httpstmeVI8Cr1np5kxhy4|ONLINE|BD Anonymous||
-|https://t.me/+mkenB9QfhQliMDZk|ONLINE|DDoSia Project||
-|https://t.me/+mwIXV9Zifx45NTEx|ONLINE|NoName057(16)||
-|https://t.me/+q3YVsglIc-c0ZTQx|ONLINE|NoName057(16)||
-|https://t.me/nnm05716fra|ONLINE|NoName057(16) - FR||
-|https://t.me/+VCbIg0TBi4BjY2Nh|ONLINE|NoName057(16)||
-|https://t.me/+s4lixGcPk_hlOTMx|ONLINE|NoName057(16)||
-|https://t.me/+35h5P-WxO6MyMTJh|VALID|SH Groups 2||
-|https://t.me/+c6YjupW8zIVkOTQ1|VALID|SHINY CORP 2||
+|https://t.me/+mkenB9QfhQliMDZk|EXPIRED|DDoSia Project||
+|https://t.me/+mwIXV9Zifx45NTEx|EXPIRED|NoName057(16)||
+|https://t.me/+q3YVsglIc-c0ZTQx|EXPIRED|NoName057(16)||
+|https://t.me/nnm05716fra|OFFLINE|NoName057(16) - FR||
+|https://t.me/+VCbIg0TBi4BjY2Nh|EXPIRED|NoName057(16)||
+|https://t.me/+s4lixGcPk_hlOTMx|EXPIRED|NoName057(16)||
+|https://t.me/+35h5P-WxO6MyMTJh|EXPIRED|SH Groups 2||
 |https://t.me/SWORDINTEL|ONLINE|The Silicon Inspector||
-|https://t.me/+iK7ypBGWTUJlOGI0|VALID|Z-Pentest||
+|https://t.me/+iK7ypBGWTUJlOGI0|EXPIRED|Z-Pentest||
 |https://t.me/MrS0ul_Official|ONLINE|Mr. Soul Official||
 |https://t.me/Cyb3rAvengers|ONLINE|CyberAv3ngers||
-|https://t.me/wiped404|ONLINE|Wiped|DDoS|
-|https://t.me/+jwNpFQT7WMw5Mjg0|VALID|DDoSia Project||
-|https://t.me/+1QpgQXid7A85NWRh|NOT VALID|NoName057(16) eng vers||
-|https://t.me/+tFkAL9_LZYRjZTNh|NOT VALID|NoName057(16) - DE||
-|https://t.me/+-ojdpM4FCPA1MzAx|NOT VALID|NoName057(16) - ES||
-|https://t.me/+IXLNLLsXEg83OGUx|NOT VALID|NoName057(16) - IT||
-|https://t.me/+EAXSh4Lu20cwMzRh|NOT VALID|NoName057(16) - RU||
+|https://t.me/wiped404|OFFLINE|Wiped|DDoS|
+|https://t.me/+jwNpFQT7WMw5Mjg0|EXPIRED|DDoSia Project||
+|https://t.me/+1QpgQXid7A85NWRh|EXPIRED|NoName057(16) eng vers||
+|https://t.me/+tFkAL9_LZYRjZTNh|EXPIRED|NoName057(16) - DE||
+|https://t.me/+-ojdpM4FCPA1MzAx|EXPIRED|NoName057(16) - ES||
+|https://t.me/+IXLNLLsXEg83OGUx|EXPIRED|NoName057(16) - IT||
+|https://t.me/+EAXSh4Lu20cwMzRh|EXPIRED|NoName057(16) - RU||
 |https://t.me/V3lV3tTeam|ONLINE|Velvet Team||
 |https://t.me/forumnoxcommunity|ONLINE|Forum Nox commmunity||
 |https://t.me/forumnoxannouncements|ONLINE|Forum Nox announcements||

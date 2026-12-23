@@ -596,6 +596,7 @@
 |[RISEN](http://o6pi3u67zyag73ligtsupin5rjkxpfrbofwoxnhimpgpfttxqu7lsuyd.onion)|OFFLINE||https://t.me/risenservice||
 |[ROBINHOOD](https://robinhoodleaks.tumblr.com)|OFFLINE||||
 |[ROOK](http://gamol6n6p2p4c3ad7gxmx3ur7wwdwlywebo2azv3vv5qlmjmole2zbyd.onion)|OFFLINE||||
+|[ROOKLOCKER](http://nm6wesaejdysih6oyr3qarle6wy36kcm4is6xnpvsfokrsh3qjvyloyd.onion)|ONLINE||E44DE915BCDB8BF313F568CDDDED41730ACFBA9028B4EF8E50B487A9F56C9A7D00EB165A040E||
 |[ROYAL (Victims Page)](http://royal2xthig3ou5hd7zsliqagy6yygk2cdelaxtni2fyad6dpmpxedid.onion)|ONLINE||||
 |[ROYAL](http://royal4ezp7xrbakkus3oofjw6gszrohpodmdnfbe5e4w3og5sm7vb3qd.onion)|OFFLINE||||
 |[RRANSOM (Victims page)](http://t2tqvp4pctcr7vxhgz5yd5x4ino5tw7jzs3whbntxirhp32djhi7q3id.onion/check_payment_form)|OFFLINE||||

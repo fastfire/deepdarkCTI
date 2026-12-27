@@ -234,7 +234,7 @@
 |[EVERSTAKE](http://everstakewfma6sxdpshoq4ebtnqamsxnajrtzu2cflai77kfup5kzyd.onion)|ONLINE||0081D17BE7CA54B39C773A182D4B56CB9B5E9EBA830214BEBE8214346572C304D114695C99BC||
 |[EVILCORP](http://hpoo4dosa3x4ognfxpqcrjwnsigvslm7kv6hvmhh2yqczaxy3j6qnwad.onion)|OFFLINE||||
 |[EXFILSQUAD](http://exfil5gqmbxrg6yky5aeitkdj7kfwxxjh3wxzrtlewjqi2x67o634iyd.onion)|ONLINE||||
-|[EXFS](http://fqn2t3mjt62j3sofi6rzyr7nxi6suckn64jcnijpytrkjrucqi2vx7qd.onion)|ONLINE||||
+|[EXFS](http://fqn2t3mjt62j3sofi6rzyr7nxi6suckn64jcnijpytrkjrucqi2vx7qd.onion)|ONLINE||exfs@protonmail.com||
 |[EXITIUM](http://m3ksukzn2glzfdvlusohril7n3iyk4z4fudf6mm22lwhpbpt5aiee5qd.onion)|ONLINE||||
 |[EXODUS](http://ddaztq2ky4enz7bh33zmza33iqov74ms6wsk3sayxwzbpr3c3cf4naqd.onion:5000)|ONLINE||||
 |[EXORCIST](http://7iulpt5i6whht6zo2r52f7vptxtjxs3vfcdxxazllikrtqpupn4epnqd.onion)|OFFLINE||||
@@ -607,12 +607,12 @@
 |[ROYAL](http://royal4ezp7xrbakkus3oofjw6gszrohpodmdnfbe5e4w3og5sm7vb3qd.onion)|OFFLINE||||
 |[RRANSOM (Victims page)](http://t2tqvp4pctcr7vxhgz5yd5x4ino5tw7jzs3whbntxirhp32djhi7q3id.onion/check_payment_form)|OFFLINE||||
 |[RUN SOME WARES](http://rnsmwareartse3m4hjsumjf222pnka6gad26cqxqmbjvevhbnym5p6ad.onion)|ONLINE||||
-|[RX00RX](httè://gc2djqf4hpk3qe3f6qt3uhzdz4lkiec3537c42kz6unheglhfwcr4oad.onion)|ONLINE||||
+|[RX00RX](http://gc2djqf4hpk3qe3f6qt3uhzdz4lkiec3537c42kz6unheglhfwcr4oad.onion)|ONLINE||rx00rx@proton.me - session: 058ee23f0b62a60c5d3de98a5eb39fc60520f93c40d623b74c88803a7463b4e658||
 |[SAFEPAY](http://nj5qix45sxnl4h4og6hcgwengg2oqloj3c2rhc6dpwiofx3jbivcs6qd.onion)|OFFLINE||||
 |[SAFEPAY](http://nz4z6ruzcekriti5cjjiiylzvrmysyqwibxztk6voem4trtx7gstpjid.onion)|ONLINE||||
 |[SAFEPAY](http://j3dp6okmaklajrsk6zljl5sfa2vpui7j2w6cwmhmmqhab6frdfbphhid.onion)|ONLINE||||
 |[SAFEPAY](http://safepaypfxntwixwjrlcscft433ggemlhgkkdupi2ynhtcmvdgubmoyd.onion)|ONLINE||||
-|[SAMURAI](http://samuraifvfvuxuch5ps2kdt3symnqjcqx5fylux5halwzpnel5in4fyd.onion)|ONLINE||||
+|[SAMURAI](http://samuraifvfvuxuch5ps2kdt3symnqjcqx5fylux5halwzpnel5in4fyd.onion)|ONLINE||session: 0583e3874b036f28fdca801a2bd7021ba5566b32464ed4bb1d3ebe75f464fbd043||
 |[SARCOMA](http://sarcomawmawlhov7o5mdhz4eszxxlkyaoiyiy2b5iwxnds2dmb4jakad.onion)|ONLINE||SarcomaGroup@onionmail.org - D7A5E0027572764BE600925712D079472FF950F954553FF07E823FF1D068C31292E5E5F31AE4||
 |[SATAN LOCK](http://212.24.99.211)|ONLINE||CF7175635116009D235F2BC2C657CB4DF1B18317D4EADD30F8238C33E2D2116851C9344C774D||
 |[SATAN LOCK](http://5g2e.l.time4vps.cloud)|ONLINE||CF7175635116009D235F2BC2C657CB4DF1B18317D4EADD30F8238C33E2D2116851C9344C774D||

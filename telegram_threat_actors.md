@@ -222,7 +222,7 @@
 |https://t.me/Crackers_Club|OFFLINE|Configs, Combos||
 |https://t.me/Crackingcombolist|OFFLINE|Cracking Combo|combos|
 |https://t.me/Craxpro_Channel|OFFLINE|Cracking, spamming, carding||
-|https://t.me/CrazyHuntersTeam|ONLINE|Crazy Hunters Team|Ransomware gang|
+|https://t.me/CrazyHuntersTeam|OFFLINE|Crazy Hunters Team|Ransomware gang|
 |https://t.me/crewcomboteams|ONLINE|Crew Combo Teams||
 |https://t.me/crewcomboteam|OFFLINE|Combo List||
 |https://t.me/cristallineforum|ONLINE|Cristalline Forum||
@@ -1031,7 +1031,7 @@
 |https://t.me/+SaW6kM8EKIA4NmFh|EXPIRED|NNM057(16) eng vers||
 |https://t.me/ShadowClawz404v2|ONLINE|Shadow Clawz 404 - v.2|DDoS|
 |https://t.me/jacuzszi|OFFLINE|The Jacuzzi New Era||
-|https://t.me/team1914_backup|ONLINE|Team1914_backup|DDoS|
+|https://t.me/team1914_backup|OFFLINE|Team1914_backup|DDoS|
 |https://t.me/team1914_official|OFFLINE|Team1914_official_Chat|DDoS|
 |https://t.me/+5Q-AbruRPvs1ODg1|EXPIRED|Team1914_official|DDoS|
 |https://t.me/xServerKillersx|ONLINE|Server Killers||
@@ -1062,10 +1062,10 @@
 |https://t.me/espeonsh|OFFLINE|ShinyHunters/Lapsus$/UNC6783||
 |https://t.me/outsidenovember|ONLINE|OutSideNovember||
 |https://t.me/NewUNC6783|OFFLINE|UNC6783||
-|https://t.me/infrastructuredestruction|ONLINE|Infrastructure Destruction Squad||
-|https://t.me/zzzszzsd|ONLINE|infrastructure destruction squad 聊天||
+|https://t.me/infrastructuredestruction|OFFLINE|Infrastructure Destruction Squad||
+|https://t.me/zzzszzsd|OFFLINE|infrastructure destruction squad 聊天||
 |https://t.me/waykuratdistrc|ONLINE|WAY-KURAP OPERATION||
-|https://t.me/Ransomwareg|ONLINE|BLACKNET-00 Ransomware||
+|https://t.me/Ransomwareg|OFFLINE|BLACKNET-00 Ransomware||
 |https://t.me/darkstormteam9|OFFLINE|Dark Storm Team||
 |https://t.me/darkstormteamchats|ONLINE|Dark Storm Team chat||
 |https://t.me/+yM1NGYGCKQk3MGIx|EXPIRED|NoName057(16)||
@@ -1094,12 +1094,12 @@
 |https://t.me/forumnoxannouncements|ONLINE|Forum Nox announcements||
 |https://t.me/+49cZBMi4e605ZmJi|VALID|team1914_ru|DDoS|
 |https://t.me/+ye4j_c5d3WNiMjky|VALID|NoName057(16) eng vers||
-|https://t.me/+L6MrKnau6XoyY2Q1|VALID|NoName057(16) - DE||
-|https://t.me/+-LnbBPs3xMo0ZWQ0|VALID|NoName057(16) - ES||
-|https://t.me/+lmmAJ5BGCn9lMWJl|VALID|NoName057(16) - IT||
-|https://t.me/+eb5QyBumgG4xOGU9|VALID|NoName057(16) - RU||
-|https://t.me/+dfsmbbuDp4s5YzJk|VALID|NoName057(16) - FR||
-|https://t.me/+_kTrMenwSBo5OGMx|VALID|BLACK-ERIS|Ransomware gang|
+|https://t.me/+L6MrKnau6XoyY2Q1|EXPIRED|NoName057(16) - DE||
+|https://t.me/+-LnbBPs3xMo0ZWQ0|EXPIRED|NoName057(16) - ES||
+|https://t.me/+lmmAJ5BGCn9lMWJl|EXPIRED|NoName057(16) - IT||
+|https://t.me/+eb5QyBumgG4xOGU9|EXPIRED|NoName057(16) - RU||
+|https://t.me/+dfsmbbuDp4s5YzJk|EXPIRED|NoName057(16) - FR||
+|https://t.me/+_kTrMenwSBo5OGMx|EXPIRED|BLACK-ERIS|Ransomware gang|
 |https://t.me/+PugKarImuyQ1NDI1|VALID|BreachForums (bf.st)|Forum|
 |https://t.me/Aptlazarus|ONLINE|APT38 LAZARUS GROUP||
 |https://t.me/luckyhacker42|ONLINE|OxCloud Ops||

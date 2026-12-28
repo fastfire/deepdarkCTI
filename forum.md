@@ -272,6 +272,7 @@
 | [PWNFORUMS (Deep)](https://pwnforums.st)                                                                                                   | OFFLINE          | https://t.me/PwnForums           |
 | [PWNFORUMS (Deep)](https://pwnforums.pw)                                                                                                   | ONLINE           | https://t.me/PwnForums           |
 | [PWNFORUMS (Dark)](http://pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion)                                                  | ONLINE           | https://t.me/LoungePF            |
+| [PWSFORUMS (Deep)](https://pwsforums.pw)                                                                                                   | ONLINE           | https://t.me/PwsForums           |
 | [RAID FORUMS] (https://raidforums.ru/)                                                                                                     | ONLINE           | https://t.me/RaidForumsHub       |
 | [RAID FORUMS](https://raidforums.com)                                                                                                      | OFFLINE          |                                  |
 | [RAID FORUMS](RaidForums.im)                                                                                                               | OFFLINE          |                                  |

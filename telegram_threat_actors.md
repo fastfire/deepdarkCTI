@@ -1100,7 +1100,7 @@
 |https://t.me/+eb5QyBumgG4xOGU9|EXPIRED|NoName057(16) - RU||
 |https://t.me/+dfsmbbuDp4s5YzJk|EXPIRED|NoName057(16) - FR||
 |https://t.me/+_kTrMenwSBo5OGMx|EXPIRED|BLACK-ERIS|Ransomware gang|
-|https://t.me/+PugKarImuyQ1NDI1|VALID|BreachForums (bf.st)|Forum|
+|https://t.me/+PugKarImuyQ1NDI1|EXPIRED|BreachForums (bf.st)|Forum|
 |https://t.me/Aptlazarus|ONLINE|APT38 LAZARUS GROUP||
 |https://t.me/luckyhacker42|ONLINE|OxCloud Ops||
 |https://t.me/+cJWfJ5Ptqik4ZmY1|VALID|SHINY CORP 3||

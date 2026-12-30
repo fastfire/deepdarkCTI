@@ -217,6 +217,7 @@
 | [LEAKBASE](https://leakbase.org)                                                                                                           | OFFLINE          |                                  |
 | [LEAKBASE](https://leakbase.bz)                                                                                                            | ONLINE           |                                  |
 | [LEAKED](https://leaked.at)                                                                                                                | ONLINE           |                                  |
+| [LEAKED.MY](https://leaked.my/)                                                                                                            | ONLINE           |                                  |
 | [LEAK FORUM](https://leakforum.io)                                                                                                         | ONLINE           | https://t.me/leakforumio         |
 | [LEAK FORUM](https://leakforum.st)                                                                                                         | ONLINE           |                                  |
 | [LEAK FORUMS](https://leakforums.su)                                                                                                       | OFFLINE          |                                  |
